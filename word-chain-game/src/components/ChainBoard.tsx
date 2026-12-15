@@ -7,6 +7,16 @@ interface ChainBoardProps {
   revealAll: boolean;
 }
 
+function formatMaskedWord(word: string, revealedCount: number): string {
+  const maxHintLetters = word.length > 1 ? word.length - 1 : 0;
+  const count = Math.min(Math.max(revealedCount, 0), maxHintLetters);
+
+  return word
+    .split('')
+    .map((char, idx) => (idx < count ? char.toUpperCase() : '_'))
+    .join(' ');
+}
+
 export function ChainBoard({
   nodes,
   activeIndex,
@@ -23,13 +33,8 @@ export function ChainBoard({
       return node.word;
     }
 
-    if (node.index === activeIndex && revealedLetterCount > 0) {
-      const safeCount = Math.min(
-        revealedLetterCount,
-        Math.max(node.word.length - 1, 1)
-      );
-      const prefix = node.word.slice(0, safeCount).toUpperCase();
-      return `${prefix}...`;
+    if (node.index === activeIndex) {
+      return formatMaskedWord(node.word, revealedLetterCount);
     }
 
     return '•••';

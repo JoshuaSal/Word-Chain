@@ -280,7 +280,7 @@ body {
 .chain-node {
   min-width: 0;
   width: 100%;
-  padding: 0.65rem 0.7rem;
+  padding: 0.7rem 0.75rem;
   border: 2px solid #18181b;
   border-radius: 12px;
   background: #ffffff;
@@ -291,14 +291,15 @@ body {
 }
 
 .node-step {
-  font-size: 0.7rem;
+  font-size: 0.72rem;
   font-weight: 700;
   color: #71717a;
 }
 
 .node-word {
   font-weight: 800;
-  font-size: clamp(0.92rem, 3.3vw, 1.05rem);
+  font-size: clamp(1.05rem, 3.8vw, 1.25rem);
+  line-height: 1.2;
   overflow-wrap: anywhere;
 }
 
@@ -307,10 +308,9 @@ body {
   color: #71717a;
 }
 
-.chain-node.is-target {
-  border-style: dashed;
-  background: #fafafa;
-  color: #18181b;
+.chain-node.is-target .node-word {
+  font-size: clamp(0.8rem, 2.8vw, 0.98rem);
+  letter-spacing: 0.04em;
 }
 
 .chain-node.is-revealed-on-end {
@@ -554,35 +554,36 @@ body {
 .app-shell.is-keyboard-open .screen-card.game-screen {
   height: 100%;
   min-height: 0;
-  justify-content: flex-end;
-  gap: 0.35rem;
-  padding: 0.5rem 0.6rem;
+  justify-content: space-between;
+  gap: 0.4rem;
+  padding: 0.55rem 0.65rem;
 }
 
 .app-shell.is-keyboard-open .game-header {
-  padding: 0.4rem 0.6rem;
+  padding: 0.45rem 0.65rem;
   gap: 0.2rem;
 }
 
 .app-shell.is-keyboard-open .header-title-row h2 {
-  font-size: 1rem;
+  font-size: 1.05rem;
 }
 
 .app-shell.is-keyboard-open .game-stats {
-  font-size: 0.76rem;
+  font-size: 0.8rem;
 }
 
 .app-shell.is-keyboard-open .chain-board {
-  flex: 0 1 auto;
+  flex: 1 1 auto;
   min-height: 0;
-  padding: 0.4rem 0.5rem;
+  padding: 0.5rem 0.55rem;
+  justify-content: space-evenly;
   transform: none;
   margin-block: 0;
 }
 
 .app-shell.is-keyboard-open .chain-node {
-  padding: 0.36rem 0.5rem;
-  border-radius: 9px;
+  padding: 0.45rem 0.55rem;
+  border-radius: 10px;
   gap: 0.05rem;
 }
 
@@ -591,48 +592,58 @@ body {
 }
 
 .app-shell.is-keyboard-open .node-word {
-  font-size: 0.9rem;
+  font-size: clamp(1rem, 3.8vw, 1.18rem);
+}
+
+.app-shell.is-keyboard-open .chain-node.is-target .node-word {
+  font-size: clamp(0.92rem, 3.5vw, 1.08rem);
+  letter-spacing: 0.05em;
+}
+
+.app-shell.is-keyboard-open .connector-arrow,
+.app-shell.is-keyboard-open .turn-arrow {
+  font-size: 1rem;
 }
 
 .app-shell.is-keyboard-open .connector-turn {
-  height: 18px;
+  height: 20px;
 }
 
 .app-shell.is-keyboard-open .turn-elbow {
-  width: 20px;
-  height: 12px;
+  width: 22px;
+  height: 13px;
 }
 
 .app-shell.is-keyboard-open .feedback-banner {
-  padding: 0.3rem 0.5rem;
-  font-size: 0.78rem;
+  padding: 0.35rem 0.55rem;
+  font-size: 0.82rem;
 }
 
 .app-shell.is-keyboard-open .action-bar {
-  padding: 0.4rem 0.5rem;
-  gap: 0.4rem;
+  padding: 0.45rem 0.55rem;
+  gap: 0.45rem;
 }
 
 .app-shell.is-keyboard-open .guess-input {
-  padding: 0.4rem 0.6rem;
-  font-size: 0.95rem;
+  padding: 0.45rem 0.65rem;
+  font-size: 1rem;
 }
 
 .app-shell.is-keyboard-open .submit-arrow-button {
-  width: 36px;
-  height: 36px;
-  font-size: 1.05rem;
+  width: 38px;
+  height: 38px;
+  font-size: 1.1rem;
 }
 
 .app-shell.is-keyboard-open .guess-history {
   order: 10;
-  padding: 0.35rem 0.55rem;
-  max-height: 52px;
+  padding: 0.4rem 0.6rem;
+  max-height: 58px;
   overflow-y: auto;
   gap: 0.25rem;
 }
 
 .app-shell.is-keyboard-open .guess-chip {
-  padding: 0.15rem 0.45rem;
-  font-size: 0.78rem;
+  padding: 0.18rem 0.5rem;
+  font-size: 0.82rem;
 }
