@@ -1,3 +1,4 @@
+//src/game/wordVerifier.ts
 import wordExistsModule from 'word-exists';
 
 const LETTERS_ONLY_REGEX = /^[a-z]+$/;

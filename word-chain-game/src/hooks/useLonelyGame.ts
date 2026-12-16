@@ -1,3 +1,4 @@
+//src/hooks/useLonelyGame.ts
 import { useState } from 'react';
 import { generateWordChain } from '../game/chainGenerator';
 import { processPlayerAnswer } from '../game/answerProcessor';

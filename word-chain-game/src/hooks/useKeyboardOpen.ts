@@ -1,3 +1,4 @@
+//src/hooks/useKeyboardOpen.ts
 import { useEffect, useState } from 'react';
 
 export function useKeyboardOpen(): boolean {
